@@ -1,2 +1,49 @@
-# Physical-AI-desktop-companion
-This project bridges the gap between software and hardware,allow it to perceive its phtsical surroundings and act with real-world motion.
+# Physical AI Desktop Companion
+
+**AI 桌宠** —— 打通软件与硬件，让 AI 能感知物理环境并以真实的动作做出回应。
+
+## 项目定位
+
+**Agent 提效 + 娱乐化**。在用户与 Agent 交互的空档期，提供有价值的陪伴与反馈，而不是让用户对着屏幕发呆。
+
+## 核心需求
+
+用户在与 Agent 对话时，往往存在大量等待时间（思考、执行、生成中），不知道该做什么。桌宠填补这段空白。
+
+## 产品功能
+
+### 与 Agent 协同
+
+| 能力 | 说明 |
+| --- | --- |
+| 状态可视化 | 显示 Agent 的工作进度与工作状态 |
+| 任务提醒 | 提示需要输入、或任务/结果已完成 |
+| 语音交互 | 语音输入与语音输出 |
+| 口头指令 | 通过语音直接下达指示 |
+| 快捷控制 | 简单按键操作 |
+
+### 娱乐互动
+
+- **智能语音交流**：自然对话，随时闲聊
+- **动态机器人**：会动的小机器人，带来生命感
+- **触摸交互**：通过触摸获得真实反馈
+- **角色化形象**：可接入网络流行动画角色（哈基米、奶龙等），或猫、狗等小动物
+
+## 为什么是硬件
+
+**Q：硬件桌宠相比软件桌宠优势在哪里？**
+
+A：提供真实的互动体验，无需长时间盯着屏幕，既娱乐又放松。
+
+## 参考与同类项目
+
+| 项目 | 亮点 | 可借鉴方向 |
+| --- | --- | --- |
+| [哈基米机](https://oshwhub.com/eda_gqvzlprk/project_cnbmkbjc) | 桌宠形象呈现 Codex / CC / 龙虾等 Agent 的后台工作状态，支持语音下指令、自定义形象与小组件 | 与本项目定位最接近，可直接参考 Agent 状态呈现方式 |
+| [智能陪伴机器狗](https://oshwhub.com/twowinter/robotdog) | 面向儿童，融合声纹识别、自然语言理解与情感交互，可识别家庭成员声音并执行握手、行走等动作 | 多模态交互与情感化表达；真实运动能力 |
+| [ESP-VoCat 喵伴](https://oshwhub.com/esp-college/echoear) | 乐鑫 × 火山引擎扣子大模型打造的 AI 开发套件，面向玩具、智能音箱等语音交互产品 | 大模型语音链路与软硬件一体化参考方案 |
+| [ESP32-S3-DevKitC-1 文档](https://docs.espressif.com/projects/esp-dev-kits/zh_CN/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html#id1) | 乐鑫官方 ESP32-S3 开发板说明 | 硬件选型与开发环境搭建 |
+
+## 项目状态
+
+项目处于早期构想与原型阶段。
