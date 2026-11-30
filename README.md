@@ -42,7 +42,12 @@ A：提供真实的互动体验，无需长时间盯着屏幕，既娱乐又放�
 | [哈基米机](https://oshwhub.com/eda_gqvzlprk/project_cnbmkbjc) | 桌宠形象呈现 Codex / CC / 龙虾等 Agent 的后台工作状态，支持语音下指令、自定义形象与小组件 | 与本项目定位最接近，可直接参考 Agent 状态呈现方式 |
 | [智能陪伴机器狗](https://oshwhub.com/twowinter/robotdog) | 面向儿童，融合声纹识别、自然语言理解与情感交互，可识别家庭成员声音并执行握手、行走等动作 | 多模态交互与情感化表达；真实运动能力 |
 | [ESP-VoCat 喵伴](https://oshwhub.com/esp-college/echoear) | 乐鑫 × 火山引擎扣子大模型打造的 AI 开发套件，面向玩具、智能音箱等语音交互产品 | 大模型语音链路与软硬件一体化参考方案 |
-| [ESP32-S3-DevKitC-1 文档](https://docs.espressif.com/projects/esp-dev-kits/zh_CN/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html#id1) | 乐鑫官方 ESP32-S3 开发板说明 | 硬件选型与开发环境搭建 |
+
+## 学习资料
+
+- [乐鑫科技官网](https://www.espressif.com) —— 芯片、开发板、SDK 与文档的官方入口
+- [乐鑫科技 Espressif 教学视频（Bilibili 合集）](https://space.bilibili.com/538078399/lists/1383004?type=season) —— ESP 系列芯片与开发套件的入门/进阶教程
+- [ESP32-S3-DevKitC-1 开发板文档](https://docs.espressif.com/projects/esp-dev-kits/zh_CN/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html#id1) —— 乐鑫官方开发板说明，硬件选型与开发环境搭建
 
 ## 项目状态
 
