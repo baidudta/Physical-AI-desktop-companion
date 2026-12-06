@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+const base = `http://127.0.0.1:${process.env.PORT || 3210}`;
+const post = (path, body = {}, extra = {}) => fetch(base + path, { method: 'POST', headers: { 'Content-Type': 'application/json', ...extra }, body: JSON.stringify(body) });
+const index = await fetch(base);
+assert.equal(index.status, 200); assert.ok((await index.text()).includes('Codex 伴伴'));
+assert.match(index.headers.get('content-security-policy'), /frame-ancestors 'none'/);
+assert.equal((await post('/api/demo', {}, { Origin: 'https://other.invalid' })).status, 403);
+assert.equal((await fetch(base + '/.env')).status, 404);
+assert.equal((await fetch(base + '/src/codex-rpc.mjs')).status, 404);
+assert.equal((await fetch(base + '/api/demo', { method: 'POST', body: '{}' })).status, 415);
+assert.equal((await fetch(base + '/api/audio', { method: 'POST', headers: { 'Content-Type': 'text/plain' }, body: 'test' })).status, 400);
+assert.equal((await post('/api/chat-sync', { enabled: 'yes' })).status, 400);
+if (process.argv.includes('--sync')) {
+  if (!process.env.COMPANION_TEST_SYNC) throw new Error('同步开关自检只允许在隔离测试服务上运行，请设置 COMPANION_TEST_SYNC=1。');
+  const syncOn = await post('/api/chat-sync', { enabled: true }); assert.equal(syncOn.status, 200);
+  const linked = await syncOn.json(); assert.equal(linked.chatSync.enabled, true); assert.equal(linked.task.mode, 'chat');
+  const syncOff = await post('/api/chat-sync', { enabled: false }); assert.equal(syncOff.status, 200);
+  assert.equal((await syncOff.json()).chatSync.enabled, false);
+}
+const created = await post('/api/demo'); assert.equal(created.status, 201);
+const demo = await created.json(); assert.equal(demo.mode, 'demo');
+assert.equal((await post(`/api/tasks/${demo.id}/send`, { text: 'should reject' })).status, 400);
+assert.equal((await post(`/api/tasks/${demo.id}/interrupt`)).status, 200);
+const snapshot = await (await fetch(base + '/api/state')).json();
+assert.equal(snapshot.tasks.find(t => t.id === demo.id).status, 'interrupted');
+const response = await fetch(base + '/api/events');
+assert.equal(response.headers.get('content-type'), 'text/event-stream; charset=utf-8');
+const reader = response.body.getReader(); const first = await reader.read();
+assert.match(new TextDecoder().decode(first.value), /event: state/); await reader.cancel();
+if (process.argv.includes('--sync')) assert.ok(!snapshot.tasks.some(t => t.mode === 'chat'));
+console.log(`HTTP 自检通过：${process.argv.includes('--sync') ? '当前聊天同步开启/关闭、' : ''}页面、SSE、演示中断、跨站拒绝、文件访问限制与音频格式校验。`);

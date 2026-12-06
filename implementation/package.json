@@ -1,0 +1,16 @@
+{
+  "name": "codex-companion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "本地 Codex 任务助手：步骤进度、完成提醒、文字与语音控制",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check server.mjs && node --check src/codex-rpc.mjs && node --check src/task-store.mjs && node --check src/companion.mjs && node --check src/transcription.mjs && node --check src/chat-sync.mjs && node --check src/chat-sync-group.mjs && node --check scripts/bind-chat.mjs && node --check scripts/report-progress.mjs && node --check public/app.js && node --check public/pet.js && node --check src/pet-mode.mjs && node --check src/desktop-voice.mjs && node --check public/voice-task.js",
+    "bind:chat": "node scripts/bind-chat.mjs",
+    "smoke:codex": "node scripts/smoke-codex.mjs"
+  }
+}

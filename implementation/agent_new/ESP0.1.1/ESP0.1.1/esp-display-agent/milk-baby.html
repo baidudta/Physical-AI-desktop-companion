@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dce6d8">
+  <title>奶香小团子 · 口袋绘本</title>
+  <style>
+    :root { color-scheme: light; --paper: #fff9e9; --ink: #304c3e; --muted: #576954; --rule: #c5c9ac; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center;
+      padding: clamp(18px, 5vw, 72px); color: var(--ink);
+      font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      background: radial-gradient(#abbda6 0.8px, transparent 1px) 0 0 / 12px 12px, #dce6d8;
+    }
+    .book {
+      width: min(100%, 1040px); padding: 24px clamp(22px, 4vw, 52px) 19px;
+      border: 1.5px solid #859780; border-radius: 16px 20px 18px 15px;
+      background: radial-gradient(ellipse at 40% 15%, #fffcf3, transparent 70%), var(--paper);
+      box-shadow: 0 4px 0 -1px #f0ebd6, 0 5px 0 -1px #97a68c, 0 15px 32px -18px #50644e;
+    }
+    .book-head, .book-foot, .brand, .edition, .kicker, .swatches { display: flex; align-items: center; }
+    .book-head, .book-foot { justify-content: space-between; gap: 12px; }
+    .book-head { padding-bottom: 17px; border-bottom: 1px solid var(--rule); }
+    .brand { gap: 11px; font-size: 15px; font-weight: 700; letter-spacing: .14em; }
+    .brand svg { width: 35px; height: 35px; }
+    .small-type { font: 600 10px/1.5 ui-monospace, "Cascadia Mono", Consolas, monospace; letter-spacing: .15em; }
+    .edition { gap: 10px; color: var(--muted); }
+    .edition::before { content: ""; width: 24px; height: 1px; background: #99a88c; }
+    .spread { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr); align-items: center; padding: 12px 0 9px; }
+    .copy { padding-left: clamp(6px, 3.5vw, 44px); }
+    .kicker { gap: 9px; color: #626e50; }
+    .kicker::before { content: ""; width: 9px; height: 9px; background: #c88a46; transform: rotate(45deg); border-radius: 2px; }
+    h1 { margin: 17px 0 18px; font: 900 clamp(50px, 5.3vw, 74px)/1.12 "Songti SC", "STZhongsong", "Noto Serif CJK SC", SimSun, serif; letter-spacing: .055em; }
+    h1 > span { display: block; }
+    .underlined { position: relative; width: max-content; isolation: isolate; }
+    .underlined::after { content: ""; position: absolute; z-index: -1; inset: auto .02em .025em -.025em; height: .18em; border-radius: 65% 35% 52% 34%; background: #f3d690; transform: rotate(-2deg); }
+    .story { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.9; letter-spacing: .06em; }
+    .tickle { margin-top: 26px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; padding: 9px 19px; border: 1.5px solid #304d3d; border-radius: 24px; background: #456954; color: #fff9e9; box-shadow: 0 3px 0 #304d3d; font: 600 14px/1.4 inherit; font-family: inherit; font-size: 14px; font-weight: 600; letter-spacing: .08em; cursor: pointer; }
+    .tickle[hidden] { display: none; }
+    .tickle svg { width: 19px; height: 19px; }
+    .tickle:focus-visible { outline: 3px solid #b26d2e; outline-offset: 5px; }
+    @media (hover: hover) { .tickle:hover { background: #385b47; } }
+    .tickle:active { transform: translateY(2px); box-shadow: 0 1px 0 #304d3d; }
+    .scene { display: block; width: 100%; height: auto; overflow: visible; }
+    .book-foot { border-top: 1px solid var(--rule); padding-top: 13px; color: var(--muted); }
+    .fig-label { display: flex; gap: 11px; align-items: baseline; font-size: 12px; letter-spacing: .1em; }
+    .fig-label b { font-weight: 600; }
+    .swatches { gap: 5px; }
+    .swatches i { width: 10px; height: 10px; border: 1px solid #594d3a22; border-radius: 50%; }
+    .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .outline { stroke: #594338; stroke-width: 3.8; stroke-linejoin: round; stroke-linecap: round; }
+    .line { fill: none; stroke: #594338; stroke-width: 2.7; stroke-linecap: round; stroke-linejoin: round; }
+    .stitch { fill: none; stroke: #a59576; stroke-width: 1.6; stroke-dasharray: 3 5; stroke-linecap: round; }
+    .blink { transform-box: fill-box; transform-origin: center; animation: blink 5.4s infinite; }
+    .happy, .hearts { display: none; }
+    .giggling .calm { display: none; }
+    .giggling .happy, .giggling .hearts { display: inline; }
+    .giggling .baby { transform-origin: 50% 85%; animation: giggle .47s ease-in-out 3; }
+    .giggling .float { animation: float 1.65s ease-out both; }
+    .giggling .float.late { animation-delay: .12s; }
+    @keyframes blink { 0%, 46%, 50%, 100% { transform: scaleY(1); } 48% { transform: scaleY(.08); } }
+    @keyframes giggle { 0%, 100% { transform: rotate(0); } 30% { transform: translateY(-3px) rotate(-1.5deg); } 70% { transform: rotate(1deg); } }
+    @keyframes float { 0% { opacity: 0; transform: translateY(7px); } 20%, 70% { opacity: 1; } 100% { opacity: 0; transform: translateY(-18px); } }
+    @media (max-width: 680px) {
+      body { padding: 15px; }
+      .book { width: min(100%, 470px); padding: 15px 18px; }
+      .book-head { padding-bottom: 11px; } .brand { font-size: 13px; gap: 7px; } .brand svg { width: 30px; height: 30px; }
+      .spread { display: flex; flex-direction: column; padding: 4px 0 21px; }
+      .scene { order: -1; max-width: 380px; }
+      .copy { padding: 0; text-align: center; } .kicker { justify-content: center; }
+      h1 { font-size: clamp(32px, 8.4vw, 44px); margin: 8px 0 10px; } h1 > span { display: inline-block; }
+      .story { font-size: 13px; } .story br { display: none; }
+      .tickle { margin-top: 14px; } .book-foot { padding-top: 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .blink, .giggling .baby, .giggling .float { animation: none; } }
+  </style>
+</head>
+<body>
+  <main class="book">
+    <header class="book-head">
+      <div class="brand">
+        <svg viewBox="0 0 38 38" aria-hidden="true" fill="none" stroke="#44614c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10q8-3 16 2 8-5 16-2v20q-8-3-16 2-8-5-16-2z" fill="#e5ead6"/><path d="M6 7q7-1 13 4 6-5 13-4v20q-7-1-13 4-6-5-13-4z" fill="#fff7da"/><path d="M19 12v16m-9-14q3 0 5 2m-5 3q3 0 5 2"/><path d="M25 13q0 3-3 4 3 0 3 4 1-4 4-4-3-1-4-4z" fill="#e6b867" stroke="none"/>
+        </svg>
+        口袋绘本
+      </div>
+      <span class="edition small-type">VOL. 01</span>
+    </header>
+
+    <section class="spread" aria-labelledby="book-title">
+      <div class="copy">
+        <div class="kicker small-type" lang="en">LITTLE MILK BABY</div>
+        <h1 id="book-title"><span>奶香</span><span class="underlined">小团子</span></h1>
+        <p class="story">两只小手抱紧奶瓶，<br>嘴角还藏着一滴奶。</p>
+        <button class="tickle" id="tickle" type="button" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M12 20S3.5 15 3.5 9.5c0-4.4 5.5-5.9 8.5-1.9 3-4 8.5-2.5 8.5 1.9C20.5 15 12 20 12 20Z"/><path d="M6.4 9.6c0-1.3.7-2.1 1.8-2.2" stroke-linecap="round"/></svg>
+          逗逗奶娃
+        </button>
+        <span id="reaction" class="sr-only" role="status"></span>
+      </div>
+
+      <svg class="scene" id="scene" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 480" role="img" aria-labelledby="art-title art-desc">
+        <title id="art-title">抱着奶瓶的奶牛装宝宝</title>
+        <desc id="art-desc">小团子坐在浅绿格纹前，穿着有小犄角的奶牛连体衣。一绺卷发从帽子里探出来，圆脸蛋红扑扑的，两只光脚丫朝前翘着。</desc>
+        <defs>
+          <radialGradient id="skin" cx="43%" cy="32%" r="76%"><stop stop-color="#fff0d7"/><stop offset=".68" stop-color="#ffdfbc"/><stop offset="1" stop-color="#f5c19e"/></radialGradient>
+          <radialGradient id="blush"><stop stop-color="#f29589" stop-opacity=".82"/><stop offset=".58" stop-color="#f2a094" stop-opacity=".63"/><stop offset="1" stop-color="#f4a18f" stop-opacity="0"/></radialGradient>
+          <linearGradient id="fleece" x2=".34" y2="1"><stop stop-color="#fffdf2"/><stop offset=".64" stop-color="#faf1dc"/><stop offset="1" stop-color="#e9dabd"/></linearGradient>
+          <linearGradient id="horn" x2=".65" y2="1"><stop stop-color="#ffe5a8"/><stop offset="1" stop-color="#dfae71"/></linearGradient>
+          <linearGradient id="glass" x2="1" y2=".18"><stop stop-color="#b4d5c8"/><stop offset=".27" stop-color="#f3fbec"/><stop offset=".74" stop-color="#e5f3e8"/><stop offset="1" stop-color="#a4c7b9"/></linearGradient>
+          <pattern id="gingham" patternUnits="userSpaceOnUse" width="23" height="23" patternTransform="rotate(-8)"><rect width="23" height="23" fill="#e9eed8"/><path d="M5 0v23M0 5h23" stroke="#bdd2b1" stroke-width="7" opacity=".35"/><path d="M16 0v23M0 16h23" stroke="#fff9dc" stroke-width="1.4" opacity=".85"/></pattern>
+          <path id="hood" d="M121 207c-1-45 10-82 36-110 24-26 60-41 103-42 52-2 90 15 113 45 22 27 32 66 29 109 3 42-12 74-46 92-37 19-135 24-185 3-33-14-53-49-50-97Z"/>
+          <path id="face" d="M140 202c-1-38 13-65 39-79 20-11 42-11 66-13 30-3 55-3 78 4 36 10 56 36 59 69 2 17 0 24 5 39 7 24-3 44-25 59-22 16-58 25-99 25-43 1-80-7-105-24-21-14-29-35-23-56 3-11 5-16 5-24Z"/>
+          <path id="suit" d="M207 276c-31 9-52 33-56 60-3 17 2 29 12 40-7 21 4 40 27 49 34 13 96 15 134 1 27-9 39-30 32-54 13-16 15-33 6-53-8-21-28-37-56-44Z"/>
+          <clipPath id="hood-clip"><use href="#hood"/></clipPath><clipPath id="face-clip"><use href="#face"/></clipPath><clipPath id="suit-clip"><use href="#suit"/></clipPath>
+          <g id="spark"><path d="M0-10Q1-2 8 0 1 2 0 10-1 2-8 0-1-2 0-10Z" fill="#edc574" stroke="#a57949" stroke-width="1.5" stroke-linejoin="round"/></g>
+          <g id="flower" stroke="#938866" stroke-width="1.3"><path d="M0-4c-9-11-15-2-7 4-13 0-9 12 2 7-4 12 8 12 9 1 7 10 15 1 6-5 12-5 5-15-4-7C10-16-2-17 0-4Z" fill="#fffae5"/><circle cx="2" cy="2" r="4" fill="#e6b667"/></g>
+          <g id="foot">
+            <path class="outline" fill="url(#skin)" d="M-24-5c-6-8-3-18 4-21 4-2 8-1 11 2 2-6 8-9 14-7 6 1 10 6 10 12 8-5 16 1 16 9 1 7-2 14-5 21-3 12-10 21-20 24-14 4-26-4-31-16-4-9-4-17 1-24Z"/>
+            <ellipse cx="0" cy="11" rx="19" ry="17" fill="url(#blush)" opacity=".6"/>
+            <g fill="none" stroke="#ca947b" stroke-width="2.1" stroke-linecap="round"><path d="M-20-18q4-3 7 1m6-8q5-2 8 2m13 7q-2 3-2 6M-10 17q6 5 12 2"/></g>
+            <path d="M-18 3q-2 4-1 8" fill="none" stroke="#fff1d8" stroke-width="3.5" stroke-linecap="round"/>
+          </g>
+          <path id="heart" d="M0 4C-16-4-11-15-4-13q4 1 5 5c5-7 12-5 12 1C13-2 6 2 0 4Z" fill="#e69786" stroke="#976453" stroke-width="1.6" stroke-linejoin="round"/>
+        </defs>
+
+        <!-- A gingham quilt and a few pressed-flower details. -->
+        <path d="M461 243c5 108-73 185-195 188-116 4-202-69-203-176-2-109 73-195 187-199 117-6 207 75 211 187Z" fill="url(#gingham)"/>
+        <ellipse cx="260" cy="435" rx="136" ry="11" fill="#a4b491" opacity=".34"/>
+        <ellipse cx="263" cy="434" rx="102" ry="6" fill="#9da98a" opacity=".23"/>
+        <use href="#spark" transform="translate(73 216) rotate(9)"/><use href="#spark" transform="translate(411 66) scale(.72)"/><use href="#spark" transform="translate(450 286) rotate(-10) scale(.8)"/>
+        <g fill="#c89d62"><circle cx="61" cy="199" r="2.2"/><circle cx="428" cy="64" r="2"/><circle cx="446" cy="305" r="2.4"/></g>
+        <g transform="translate(82 375) rotate(-15)"><path d="M3 26Q8 14 4 0M6 19Q-5 18-7 9 3 10 6 19Zm1-5q2-9 10-10-1 8-10 10Z" fill="#a5bf93" stroke="#758b68" stroke-width="1.7" stroke-linejoin="round"/><use href="#flower"/></g>
+        <use href="#flower" transform="translate(423 377) rotate(21) scale(.76)"/>
+        <g fill="none" stroke="#99aa83" stroke-width="2.2" stroke-linecap="round"><path d="M104 389q4-6 4-12m2 12q4-4 7-5m285 20q0-6 4-10m0 11q4-4 8-4"/></g>
+
+        <g class="baby">
+          <!-- The romper, its seams and the neckerchief sit behind the hood. -->
+          <use href="#suit" fill="url(#fleece)"/>
+          <g clip-path="url(#suit-clip)"><path d="M149 361c14-13 30-5 38 6 10 14 24 13 29 23 6 13-4 27-21 31l-46-10Zm175 3c9-8 25-6 36-1l13 46-40 20c5-15-15-16-17-29-2-15 19-20 8-36Z" fill="#70584a"/><path d="M167 391q58 60 178 11-19 43-118 36Z" fill="#ab9878" opacity=".19"/></g>
+          <use href="#suit" class="outline" fill="none"/>
+          <path d="M204 289q51 24 116-1c0 19-9 33-23 41-18 11-33 17-45 14-19-4-43-24-48-54Z" fill="#a5c2a9" class="outline"/>
+          <path d="M211 298q14 29 43 38 24 3 55-28" fill="none" stroke="#f9f2d7" stroke-width="2" stroke-dasharray="3 5" stroke-linecap="round"/>
+          <path class="stitch" d="M227 402q31 9 66 0"/>
+
+          <!-- Floppy ears, little butter-coloured horns, and a piebald fleece hood. -->
+          <path class="outline" fill="#705749" d="M166 125c-22-5-41-31-65-31-16-1-27 6-27 17 0 18 14 37 31 45 18 8 41 3 56-8Z"/>
+          <path d="M87 111c20-4 43 23 62 28-23 11-47 2-58-16q-4-6-4-12Z" fill="#e8b5a3"/>
+          <path d="M96 120q15 2 32 17" class="line" style="stroke:#bc887a;stroke-width:2"/>
+          <path class="outline" fill="url(#fleece)" d="M360 121c20-6 40-27 62-29 11-1 20 4 21 12 2 19-10 40-28 51-19 11-38 8-54-4Z"/>
+          <path d="M385 138c15-10 28-27 46-30-2 20-21 40-40 39q-7 0-11-3Z" fill="#e8b5a3"/>
+          <path d="M394 140q14-6 23-19" class="line" style="stroke:#bd8c7a;stroke-width:2"/>
+          <path class="outline" fill="url(#horn)" d="M174 94c-11-11-16-30-10-43 3-7 8-10 12-4 5 9 12 15 22 20l7 14Z"/>
+          <path class="outline" fill="url(#horn)" d="M308 72c12-4 22-14 27-27 2-6 8-6 11 1 7 15 2 33-7 45l-28-5Z"/>
+          <g class="line" style="stroke:#c39767;stroke-width:2"><path d="M167 63q5 0 10-3m-8 13q7 0 12-4m149-6q6 3 12 2m-15 6q5 4 12 4"/></g>
+          <use href="#hood" fill="url(#fleece)"/>
+          <g clip-path="url(#hood-clip)">
+            <path d="M112 95q41-48 99-46c10 19 5 32-8 38-17 8-11 20-25 27-12 6-25 3-31 18-7 16-13 22-27 22Z" fill="#654f44"/>
+            <path d="M334 65c-15 2-23 10-18 19 4 7 15 6 21 12 10 11 23 11 32 3l-4-26Z" fill="#776052"/>
+            <path d="M398 211c-12 0-24 8-23 20 1 13-10 18-14 28-6 11-2 25 12 32l37-24Z" fill="#685246"/>
+            <path d="M121 234c14 52 52 69 115 73 73 6 135-12 162-48-8 47-85 69-148 64-86 0-123-32-129-89Z" fill="#a99a7c" opacity=".25"/>
+            <path d="M226 75q24-7 51-5" class="stitch"/><path d="M145 155q-8 17-10 33m249-40q6 15 7 29" class="stitch"/>
+            <path d="M150 112q12-18 28-28" fill="none" stroke="#8a7261" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <use href="#hood" fill="none" class="outline"/>
+
+          <!-- A curl, blushing cheeks, sleepy blinks, and a tiny milk drop. -->
+          <use href="#face" fill="url(#skin)"/>
+          <g clip-path="url(#face-clip)">
+            <path d="M130 195c9-55 42-87 92-86 48-11 105-8 136 18l23 42c-24-38-52-48-83-49-44-3-72 6-97 8-31 3-56 28-71 67Z" fill="#d89976" opacity=".25"/>
+            <path d="M128 235c10 38 62 65 127 65 68 1 115-18 139-56-6 44-65 71-130 70-73 0-125-21-136-79Z" fill="#e6ae90" opacity=".36"/>
+            <path d="M166 132c24-20 51-24 81-24 20-4 46-2 61 3-17 0-21 12-37 13 1 10-4 19-14 23-12 4-22-2-22-10 0-6 4-10 9-10 5 1 7 5 5 8 7-3 5-12-2-13-11-2-18 10-29 13-9 3-17 1-20-4-7 4-18 8-32 7Z" fill="#644a3d" stroke="#594338" stroke-width="2.3" stroke-linejoin="round"/>
+            <path d="M193 125q11-7 24-9m37-2q9 0 13 7" fill="none" stroke="#9c7960" stroke-width="3" stroke-linecap="round"/>
+          </g>
+          <use href="#face" fill="none" class="outline"/>
+          <path d="M146 172c6-23 19-39 36-48m163 2q25 13 32 39" class="stitch" transform="translate(0 -6)"/>
+          <ellipse cx="170" cy="232" rx="27" ry="19" fill="url(#blush)"/><ellipse cx="348" cy="231" rx="28" ry="19" fill="url(#blush)"/>
+          <g fill="none" stroke="#d3897c" stroke-width="2.1" stroke-linecap="round"><path d="m159 233 3-5m4 8 3-6m5 5 2-4m163 2 3-5m4 8 3-6m5 5 2-4"/></g>
+          <g fill="none" stroke="#82614e" stroke-width="4.3" stroke-linecap="round"><path d="M192 173q8-7 18-5m85 0q11-4 20 3"/></g>
+          <g class="calm blink">
+            <g fill="#4e3c34"><ellipse cx="203" cy="203" rx="10" ry="13"/><ellipse cx="308" cy="202" rx="10" ry="13"/></g>
+            <g fill="#fff9eb"><circle cx="200" cy="198" r="3.5"/><circle cx="305" cy="197" r="3.5"/><circle cx="206" cy="208" r="1.5"/><circle cx="311" cy="207" r="1.5"/></g>
+          </g>
+          <g class="happy" fill="none" stroke="#594338" stroke-width="5" stroke-linecap="round"><path d="M191 207q11-18 23-3m82 0q12-16 24 2"/></g>
+          <path d="M249 219q5-7 12-2" fill="none" stroke="#d59a7d" stroke-width="3" stroke-linecap="round"/>
+          <g class="calm"><path d="M242 241q6 4 13 0 8 3 16-3c-1 13-7 20-15 20-7 0-12-6-14-17Z" fill="#865346" stroke="#654437" stroke-width="2.8" stroke-linejoin="round"/><path d="M249 253q8-7 15-2-6 10-15 2Z" fill="#efa396"/></g>
+          <g class="happy"><path d="M238 239q18 8 37-3c-1 18-7 29-18 30-10 0-17-10-19-27Z" fill="#865346" stroke="#654437" stroke-width="3" stroke-linejoin="round"/><path d="M244 256q11-10 23-3-2 9-10 10-8 1-13-7Z" fill="#efa396"/><path d="m248 242 1 5q4 2 6-1l1-3" fill="#fff9e7"/></g>
+          <path d="M274 245c0 4-4 6-3 10 1 5 8 5 9 0 1-3-2-6-3-10q-1-2-3 0Z" fill="#fff9e8" stroke="#d5bba0" stroke-width="1.3"/>
+          <path d="M247 279q7 3 13 1" fill="none" stroke="#e2b295" stroke-width="2" stroke-linecap="round"/>
+
+          <!-- Puffed sleeves and two bare soles, turned towards the reader. -->
+          <path class="outline" fill="url(#fleece)" d="M182 302c-16 5-28 20-27 37 2 17 14 29 30 30 14 1 27-6 36-17l-10-24c-9 2-17 0-22-3"/>
+          <path d="M159 328q6-14 17-18c-4 7 3 13-1 19-4 5-12 8-17 7Z" fill="#796153"/>
+          <path class="outline" fill="url(#fleece)" d="M337 303c17 4 30 21 29 36-1 15-13 28-29 30-15 2-27-4-36-16l10-25c10 1 15 0 21-4"/>
+          <g class="stitch"><path d="M171 351q10 12 23 10m150-2q9-3 14-12"/></g>
+          <path d="M201 330q9 6 12 23m99-23q-8 9-9 22" fill="none" stroke="#baad8e" stroke-width="3" stroke-linecap="round"/>
+          <path class="outline" d="M157 390q8-14 25-17 21-4 37 14l-7 28-44 3Z" fill="#f4e8ce"/><path class="outline" d="M304 390q13-16 32-13 15 2 24 15l-7 26-43-2Z" fill="#f4e8ce"/>
+          <use href="#foot" transform="translate(182 402) rotate(-24)"/><use href="#foot" transform="translate(335 403) rotate(23) scale(-1 1)"/>
+
+          <!-- A glass bottle: a wavy milk line, mint ribbing, and graduation marks. -->
+          <g transform="translate(265 350) rotate(-17)">
+            <path d="M-18-27h36v6c2 7 12 10 12 22v34q0 17-16 18h-28q-16-1-16-18V2c0-13 10-16 12-23Z" fill="url(#glass)" class="outline"/>
+            <path d="M-26 5c10-5 18 3 28 2 9 0 16-5 24-3v30q0 14-13 15h-26q-13-1-13-14Z" fill="#fff1cb"/>
+            <path d="M-26 5c10-5 18 3 28 2 9 0 16-5 24-3" fill="none" stroke="#d8c497" stroke-width="1.7"/>
+            <path d="M-19-38c0-6 5-9 9-13 3-4 0-9 3-13 3-5 11-5 14 0 2 4 0 9 3 13 4 4 9 7 9 13Z" fill="url(#horn)" class="outline"/>
+            <path d="M-3-60q-2 2-1 5" class="line" style="stroke:#fff3c9;stroke-width:3"/>
+            <rect x="-25" y="-39" width="50" height="15" rx="5" fill="#a2c8b8" class="outline"/>
+            <path d="M-17-35v7m8-7v7m9-7v7m9-7v7m8-7v7" fill="none" stroke="#648e7d" stroke-width="2" stroke-linecap="round"/>
+            <path d="M-21-7q-3 4-3 10m1 11v13" fill="none" stroke="#fffdf3" stroke-width="3.8" stroke-linecap="round"/>
+            <path d="M15 12h8m-5 7h5m-8 7h8m-5 7h5" fill="none" stroke="#739484" stroke-width="2.1" stroke-linecap="round"/>
+            <path d="M-4 35s-11-6-11-12c0-5 7-7 11-1 4-6 11-4 11 1 0 6-11 12-11 12Z" fill="#de9785" stroke="#a87160" stroke-width="1.5"/>
+          </g>
+          <path class="outline" fill="url(#skin)" d="M201 339c6-6 15-13 23-14 6-1 10 2 10 7 6-3 12-1 13 4 1 4-2 8-7 11 4 4 0 10-5 13-10 7-22 5-30-1-7-5-9-12-4-20Z"/>
+          <path class="outline" fill="url(#skin)" d="M322 338c-6-6-14-12-21-12-6-1-11 3-10 8-6-2-12 0-12 5-1 4 2 8 7 11-2 5 2 9 8 12 9 4 19 0 26-7 6-5 7-12 2-17Z"/>
+          <g fill="none" stroke="#c08c73" stroke-width="2" stroke-linecap="round"><path d="M234 332q-4 0-9 5m15 10q-4 0-8 4m59-17q4 0 8 4m-13 12q4 0 8 3"/></g>
+          <path d="M206 339q4-5 9-6m96 1 5 3" fill="none" stroke="#fff0d7" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <g class="hearts" aria-hidden="true"><g class="float"><use href="#heart" transform="translate(430 184) rotate(13)"/><use href="#heart" transform="translate(100 203) rotate(-18) scale(.66)"/></g><g class="float late"><use href="#heart" transform="translate(449 165) rotate(24) scale(.64)"/></g></g>
+      </svg>
+    </section>
+
+    <footer class="book-foot">
+      <div class="fig-label"><b class="small-type">FIG. 01</b><span>／&nbsp; 抱奶瓶的小日常</span></div>
+      <div class="swatches" aria-hidden="true"><i style="background:#69866d"></i><i style="background:#ebc479"></i><i style="background:#e6a18d"></i><i style="background:#70584a"></i></div>
+    </footer>
+  </main>
+  <script>
+    const scene = document.getElementById('scene');
+    const tickle = document.getElementById('tickle');
+    const reaction = document.getElementById('reaction');
+    let reset;
+    function giggle() {
+      clearTimeout(reset);
+      scene.classList.add('giggling');
+      reaction.textContent = '小团子眯起眼睛，咯咯地笑了！';
+      reset = setTimeout(() => {
+        scene.classList.remove('giggling');
+        reaction.textContent = '';
+      }, 1800);
+    }
+    tickle.hidden = false;
+    tickle.addEventListener('click', giggle);
+    const baby = scene.querySelector('.baby');
+    baby.style.cursor = 'pointer';
+    baby.addEventListener('click', giggle);
+  </script>
+</body>
+</html>

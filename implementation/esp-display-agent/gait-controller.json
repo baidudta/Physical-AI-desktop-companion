@@ -1,0 +1,13 @@
+{
+  "mode": "sampled-cycle",
+  "angleField": "target_deg",
+  "sourceSha256": "dfcd5797b3e2f3b5a92bbe96be2acaf143b0f01a280db1fa5068e35462a4d7a2",
+  "usPerDegree": [
+    11.11111111111111,
+    11.11111111111111,
+    11.11111111111111,
+    11.11111111111111
+  ],
+  "mappingSource": "existing 1500us neutral and direction calibration; nominal 1000/90us per degree, not measured joint-angle calibration",
+  "sourcePath": "C:\\Users\\许轩诚\\Desktop\\agent\\机器狗_Windows真机操控交接\\one_cycle_angles.json"
+}

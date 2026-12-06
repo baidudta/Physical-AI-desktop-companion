@@ -1,0 +1,308 @@
+[
+  {
+    "part": "01_Rounded_cup_open_top",
+    "triangles": 57088,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 280813.64,
+    "assembly_bounds_mm": [
+      161.99,
+      148.0,
+      172.0
+    ],
+    "print_bounds_mm": [
+      161.99,
+      148.0,
+      172.0
+    ],
+    "note": "Rounded yellow cup, open top, 3.2 mm nominal radial wall; local planar display land."
+  },
+  {
+    "part": "02_Flush_yellow_screen_bezel",
+    "triangles": 208,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 1097.2,
+    "assembly_bounds_mm": [
+      48.0,
+      1.4,
+      42.0
+    ],
+    "print_bounds_mm": [
+      48.0,
+      42.0,
+      1.4
+    ],
+    "note": "Same yellow as body; tape/adhesive install, no visible screw heads; screen opening provisional."
+  },
+  {
+    "part": "03_Screen_clip_-1",
+    "triangles": 216,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 721.72,
+    "assembly_bounds_mm": [
+      3.6,
+      9.0,
+      37.0
+    ],
+    "print_bounds_mm": [
+      3.6,
+      37.0,
+      9.0
+    ],
+    "note": "Glue clip to inside shell; foam shim to actual display thickness."
+  },
+  {
+    "part": "03_Screen_clip_1",
+    "triangles": 216,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 721.74,
+    "assembly_bounds_mm": [
+      3.6,
+      9.0,
+      37.0
+    ],
+    "print_bounds_mm": [
+      3.6,
+      37.0,
+      9.0
+    ],
+    "note": "Glue clip to inside shell; foam shim to actual display thickness."
+  },
+  {
+    "part": "04_Fixed_oval_cup_handle",
+    "triangles": 81452,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 37343.35,
+    "assembly_bounds_mm": [
+      46.08,
+      18.75,
+      123.96
+    ],
+    "print_bounds_mm": [
+      46.08,
+      123.96,
+      18.75
+    ],
+    "note": "Fixed glue attachment to cup at upper and lower returns; not load rated."
+  },
+  {
+    "part": "06_Curved_cream_belly",
+    "triangles": 9724,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 16581.0,
+    "assembly_bounds_mm": [
+      120.0,
+      26.5,
+      80.0
+    ],
+    "print_bounds_mm": [
+      120.0,
+      80.0,
+      26.5
+    ],
+    "note": "Curved ivory belly matches round cup; glue attachment."
+  },
+  {
+    "part": "05_Fixed_hugging_arm_left",
+    "triangles": 67364,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 29331.0,
+    "assembly_bounds_mm": [
+      76.34,
+      55.38,
+      50.14
+    ],
+    "print_bounds_mm": [
+      76.34,
+      50.14,
+      55.38
+    ],
+    "note": "One yellow fixed arm and hand, with four inward-curving fingers and a low thumb."
+  },
+  {
+    "part": "05_Fixed_hugging_arm_right",
+    "triangles": 67340,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 29361.75,
+    "assembly_bounds_mm": [
+      76.39,
+      55.38,
+      50.1
+    ],
+    "print_bounds_mm": [
+      76.39,
+      50.1,
+      55.38
+    ],
+    "note": "One yellow fixed arm and hand, with four inward-curving fingers and a low thumb."
+  },
+  {
+    "part": "07_SG90_continuous_chassis",
+    "triangles": 3314,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 39589.72,
+    "assembly_bounds_mm": [
+      141.0,
+      114.0,
+      20.0
+    ],
+    "print_bounds_mm": [
+      141.0,
+      114.0,
+      20.0
+    ],
+    "note": "Side-on SG90 continuous servo cradle; assumed body 23x12.5x24, ear pitch 28; verify sample."
+  },
+  {
+    "part": "08_SG90_retainer_left",
+    "triangles": 708,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 2016.6,
+    "assembly_bounds_mm": [
+      20.0,
+      35.0,
+      3.0
+    ],
+    "print_bounds_mm": [
+      20.0,
+      35.0,
+      3.0
+    ],
+    "note": "Removable servo retention strap; M2 screws, foam packing to fit actual unit."
+  },
+  {
+    "part": "09_SG90_horn_wheel_left",
+    "triangles": 1422,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 32697.89,
+    "assembly_bounds_mm": [
+      14.0,
+      56.0,
+      56.0
+    ],
+    "print_bounds_mm": [
+      56.0,
+      56.0,
+      14.0
+    ],
+    "note": "Printed wheel bolted to stock horn; horn pilot/screw dimensions provisional. No printed spline."
+  },
+  {
+    "part": "08_SG90_retainer_right",
+    "triangles": 708,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 2016.59,
+    "assembly_bounds_mm": [
+      20.0,
+      35.0,
+      3.0
+    ],
+    "print_bounds_mm": [
+      20.0,
+      35.0,
+      3.0
+    ],
+    "note": "Removable servo retention strap; M2 screws, foam packing to fit actual unit."
+  },
+  {
+    "part": "09_SG90_horn_wheel_right",
+    "triangles": 1422,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 32697.88,
+    "assembly_bounds_mm": [
+      14.0,
+      56.0,
+      56.0
+    ],
+    "print_bounds_mm": [
+      56.0,
+      56.0,
+      14.0
+    ],
+    "note": "Printed wheel bolted to stock horn; horn pilot/screw dimensions provisional. No printed spline."
+  },
+  {
+    "part": "10_Rear_hidden_skid",
+    "triangles": 2444,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 4099.29,
+    "assembly_bounds_mm": [
+      18.0,
+      20.0,
+      42.92
+    ],
+    "print_bounds_mm": [
+      18.0,
+      20.0,
+      42.92
+    ],
+    "note": "Rear third contact, PTFE foot; measure stable loaded centre of gravity before driving."
+  },
+  {
+    "part": "11_Removable_electronics_tray",
+    "triangles": 1350,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 29135.67,
+    "assembly_bounds_mm": [
+      112.0,
+      90.0,
+      3.0
+    ],
+    "print_bounds_mm": [
+      112.0,
+      90.0,
+      3.0
+    ],
+    "note": "100x80 breadboard mounting with ties; bottom battery compartment."
+  },
+  {
+    "part": "12_Battery_cradle",
+    "triangles": 612,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 13791.94,
+    "assembly_bounds_mm": [
+      74.0,
+      29.0,
+      12.0
+    ],
+    "print_bounds_mm": [
+      74.0,
+      29.0,
+      12.0
+    ],
+    "note": "Battery holder/strap envelope; confirm protected cell holder size."
+  },
+  {
+    "part": "13_Camera_clip",
+    "triangles": 208,
+    "non_manifold_edges": 0,
+    "connected_components": 1,
+    "volume_mm3": 846.71,
+    "assembly_bounds_mm": [
+      22.0,
+      3.0,
+      18.0
+    ],
+    "print_bounds_mm": [
+      22.0,
+      18.0,
+      3.0
+    ],
+    "note": "Glue/tape camera mount; actual module dimensions unknown."
+  }
+]

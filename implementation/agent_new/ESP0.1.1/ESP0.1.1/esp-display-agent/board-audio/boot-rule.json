@@ -1,0 +1,24 @@
+{
+  "id": "esp_display_boot_chime",
+  "description": "Play the local startup WAV ten times on the board speaker.",
+  "enabled": true,
+  "consume_on_match": false,
+  "match": {
+    "source_cap": "app_claw",
+    "event_type": "startup",
+    "event_key": "boot_completed",
+    "content_type": "trigger"
+  },
+  "actions": [
+    {
+      "type": "run_script",
+      "input": {
+        "path": "/fatfs/bootfx/start.lua",
+        "async": true,
+        "name": "boot-chime",
+        "exclusive": "boot-chime",
+        "timeout_ms": 90000
+      }
+    }
+  ]
+}
