@@ -1,0 +1,12 @@
+{
+  "port": "COM7",
+  "python": ".venv-dog/Scripts/python.exe",
+  "camera": 0,
+  "mirror": false,
+  "calibrated": false,
+  "centerUs": [1500, 1500, 1500, 1500, 1500],
+  "direction": [1, -1, 1, -1, 1],
+  "amplitudeUs": 100,
+  "maxSpeed": 35,
+  "targetPalmWidth": 0.22
+}

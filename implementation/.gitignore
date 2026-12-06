@@ -1,0 +1,14 @@
+# Local configuration and generated output
+.env
+config.json
+dog.json
+.data/
+.cache/
+.toolchain/
+.venv*/
+node_modules/
+dist/
+build/
+build-*/
+managed_components/
+*.log

@@ -1,0 +1,15 @@
+{
+  "port": "",
+  "microphone": "esp",
+  "pcMicrophoneName": "",
+  "rules": [
+    { "agent": "codex", "process": "^codex$", "chat": "^.+$", "composer": "^(Message|Prompt|Ask Codex|消息|输入消息)$", "send": "^(Send|Send message|发送)$", "busy": "^(Stop generating|Stop response|停止生成)$", "approval": "^(Approval required|需要批准|批准请求)$" },
+    { "agent": "claude", "process": "^(claude|claude code)$", "chat": "^(chat|conversation|session)[-_: ].+", "assistant": "^(assistant-message|agent-response)[-_:].+", "composer": "^(Message|Prompt|Reply to Claude|输入消息)$", "send": "^(Send|Send message|发送)$", "busy": "^(Stop generating|Stop response|停止生成)$", "approval": "^(Approval required|需要批准|批准请求)$" },
+    { "agent": "deepseek", "process": "^deepseek[ _-]?harness$", "chat": "^(chat|conversation|session)[-_: ].+", "assistant": "^(assistant-message|agent-response)[-_:].+", "composer": "^(Message|Prompt|输入消息)$", "send": "^(Send|Send message|发送)$", "busy": "^(Stop generating|停止生成)$", "approval": "^(Approval required|需要批准)$" },
+    { "agent": "antigravity", "process": "^antigravity$", "chat": "^(chat|conversation|session)[-_: ].+", "assistant": "^(assistant-message|agent-response)[-_:].+", "composer": "^(Message|Prompt|Ask anything|输入消息)$", "send": "^(Send|Send message|发送)$", "busy": "^(Stop generating|停止生成)$", "approval": "^(Approval required|需要批准)$" },
+    { "agent": "workbuddy", "process": "^work[ _-]?buddy$", "chat": "^(chat|conversation|session)[-_: ].+", "assistant": "^(assistant-message|agent-response)[-_:].+", "composer": "^(Message|Prompt|输入消息)$", "send": "^(Send|Send message|发送)$", "busy": "^(Stop generating|停止生成)$", "approval": "^(Approval required|需要批准)$" },
+    { "agent": "codex", "process": "^(WindowsTerminal|OpenConsole|conhost)$", "title": "^Codex\\b", "chat": "^Codex\\b" },
+    { "agent": "claude", "process": "^(WindowsTerminal|OpenConsole|conhost)$", "title": "^Claude Code\\b", "chat": "^Claude Code\\b" },
+    { "agent": "deepseek", "process": "^(WindowsTerminal|OpenConsole|conhost)$", "title": "^DeepSeek Harness\\b", "chat": "^DeepSeek Harness\\b" }
+  ]
+}
