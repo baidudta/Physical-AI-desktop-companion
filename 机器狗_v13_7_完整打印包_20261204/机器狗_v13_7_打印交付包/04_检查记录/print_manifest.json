@@ -1,0 +1,202 @@
+[
+  {
+    "id": "01_chassis_x1",
+    "name": "底盘",
+    "source_object": "底盘_v13_7_厚挡壁与压条座",
+    "quantity": 1,
+    "assembly_dimensions_mm": [
+      136.60000610351562,
+      106.80000305175781,
+      87.0
+    ],
+    "print_dimensions_mm": [
+      136.60000610351562,
+      106.80000305175781,
+      87.0
+    ],
+    "volume_mm3": 56812.55447669579,
+    "nonmanifold_edges": 0,
+    "orientation": "保持底面向下；检查高立柱、螺母槽和横向孔，局部支撑需在切片预览中确认。",
+    "assembly_note": "含四处1.6mm M3挡壁及四个面包板压条支座。先装侧向M2螺母，再装面包板。"
+  },
+  {
+    "id": "02_upper_shell_x1",
+    "name": "上壳（含耳朵）",
+    "source_object": "上壳_v13_6_维修开窗",
+    "quantity": 1,
+    "assembly_dimensions_mm": [
+      141.60000610351562,
+      110.0,
+      97.39710998535156
+    ],
+    "print_dimensions_mm": [
+      141.60000610351562,
+      110.0,
+      97.39710998535156
+    ],
+    "volume_mm3": 59085.9613887377,
+    "nonmanifold_edges": 0,
+    "orientation": "保持开口下缘向下；检查耳部斜面、屏幕开窗和薄壁的支撑。",
+    "assembly_note": "含前屏幕窗口、四肢维修开窗及耳部。勿与旧版上壳混装。"
+  },
+  {
+    "id": "03_top_lid_x1",
+    "name": "顶盖",
+    "source_object": "顶盖_v13_6_承压垫与轻量筋",
+    "quantity": 1,
+    "assembly_dimensions_mm": [
+      147.10000610351562,
+      115.5,
+      16.349998474121094
+    ],
+    "print_dimensions_mm": [
+      147.10000610351562,
+      115.5,
+      16.350013732910156
+    ],
+    "volume_mm3": 39647.88478026491,
+    "nonmanifold_edges": 0,
+    "orientation": "外侧平顶面向下，内筋和下延裙边向上；接触面可用光滑板。",
+    "assembly_note": "与上壳和四个高位M3螺母座配套，使用M3×14四颗。"
+  },
+  {
+    "id": "04_bottom_cover_x1",
+    "name": "底盖",
+    "source_object": "底盖_最终",
+    "quantity": 1,
+    "assembly_dimensions_mm": [
+      88.0,
+      68.0,
+      12.600000381469727
+    ],
+    "print_dimensions_mm": [
+      88.0,
+      68.0,
+      12.600000381469727
+    ],
+    "volume_mm3": 11902.400240898134,
+    "nonmanifold_edges": 0,
+    "orientation": "已选择包围盒端面中三角面接触面积较大的一面朝下；切片确认底面贴合。",
+    "assembly_note": "沿用原底盖，装配前检查配合。电池固定不能仅凭此底盖视为已验证。"
+  },
+  {
+    "id": "05_leg_1_x1",
+    "name": "腿1",
+    "source_object": "ref_腿1",
+    "quantity": 1,
+    "assembly_dimensions_mm": [
+      27.26999855041504,
+      7.400001525878906,
+      46.45000076293945
+    ],
+    "print_dimensions_mm": [
+      27.26999855041504,
+      46.45000076293945,
+      7.400001525878906
+    ],
+    "volume_mm3": 3236.8775135474357,
+    "nonmanifold_edges": 0,
+    "orientation": "已将较大端面朝下平放；检查凸台、孔和接触面，勿竖着沿腿长打印。",
+    "assembly_note": "对应装配文件同名腿1；舵盘、花键和轴心需实物匹配。"
+  },
+  {
+    "id": "06_leg_2_x1",
+    "name": "腿2",
+    "source_object": "ref_腿2",
+    "quantity": 1,
+    "assembly_dimensions_mm": [
+      27.270000457763672,
+      7.400001525878906,
+      46.45000076293945
+    ],
+    "print_dimensions_mm": [
+      27.270000457763672,
+      46.45000076293945,
+      7.400001525878906
+    ],
+    "volume_mm3": 3236.8776530509217,
+    "nonmanifold_edges": 0,
+    "orientation": "已将较大端面朝下平放；检查凸台、孔和接触面，勿竖着沿腿长打印。",
+    "assembly_note": "对应装配文件同名腿2；不要仅按外观随意互换。"
+  },
+  {
+    "id": "07_leg_3_x1",
+    "name": "腿3",
+    "source_object": "ref_腿3",
+    "quantity": 1,
+    "assembly_dimensions_mm": [
+      27.26999855041504,
+      7.400001525878906,
+      46.45000076293945
+    ],
+    "print_dimensions_mm": [
+      27.26999855041504,
+      46.45000076293945,
+      7.400001525878906
+    ],
+    "volume_mm3": 3236.8775135474357,
+    "nonmanifold_edges": 0,
+    "orientation": "已将较大端面朝下平放；检查凸台、孔和接触面，勿竖着沿腿长打印。",
+    "assembly_note": "对应装配文件同名腿3；舵盘、花键和轴心需实物匹配。"
+  },
+  {
+    "id": "08_leg_4_x1",
+    "name": "腿4",
+    "source_object": "ref_腿4",
+    "quantity": 1,
+    "assembly_dimensions_mm": [
+      27.270000457763672,
+      7.400001525878906,
+      46.45000076293945
+    ],
+    "print_dimensions_mm": [
+      27.270000457763672,
+      46.45000076293945,
+      7.400001525878906
+    ],
+    "volume_mm3": 3236.8776530509217,
+    "nonmanifold_edges": 0,
+    "orientation": "已将较大端面朝下平放；检查凸台、孔和接触面，勿竖着沿腿长打印。",
+    "assembly_note": "对应装配文件同名腿4；不要仅按外观随意互换。"
+  },
+  {
+    "id": "09_tail_x1",
+    "name": "闪电尾巴",
+    "source_object": "尾巴_闪电",
+    "quantity": 1,
+    "assembly_dimensions_mm": [
+      6.0,
+      32.5,
+      60.44999694824219
+    ],
+    "print_dimensions_mm": [
+      60.44999694824219,
+      32.5,
+      6.0
+    ],
+    "volume_mm3": 2703.0977961881495,
+    "nonmanifold_edges": 0,
+    "orientation": "尾巴大平面朝下，沿约6mm厚度打印。",
+    "assembly_note": "尾部舵机另购，舵盘和输出轴连接需实物确认。"
+  },
+  {
+    "id": "10_board_rail_x2",
+    "name": "面包板压条",
+    "source_object": "面包板压条_1",
+    "quantity": 2,
+    "assembly_dimensions_mm": [
+      121.0,
+      6.0,
+      2.700000762939453
+    ],
+    "print_dimensions_mm": [
+      121.0,
+      6.0,
+      2.700000762939453
+    ],
+    "volume_mm3": 1742.2993116016523,
+    "nonmanifold_edges": 0,
+    "orientation": "平整顶面朝下，四个接触脚方向朝上；同一STL打印两件。",
+    "assembly_note": "两件共用4颗M2×8与4颗M2螺母；按100×82×10mm面包板设计，轻紧，不强压板面。"
+  }
+]

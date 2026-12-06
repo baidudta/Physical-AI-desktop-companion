@@ -1,0 +1,1216 @@
+{
+  "wall_thickness_mm": 1.6,
+  "breadboard_size": [
+    100,
+    82,
+    10
+  ],
+  "board_top_z": 50,
+  "rail_contact_feet_z": 50,
+  "rail_beam_bottom_z": 50.3,
+  "rail_top_z": 52.7,
+  "rail_centers_y": [
+    -34,
+    34
+  ],
+  "rail_dimensions_mm": [
+    121,
+    6,
+    2.7
+  ],
+  "board_post_screw_centers": [
+    {
+      "x": -55.5,
+      "y": -34
+    },
+    {
+      "x": -55.5,
+      "y": 34
+    },
+    {
+      "x": 55.5,
+      "y": -34
+    },
+    {
+      "x": 55.5,
+      "y": 34
+    }
+  ],
+  "new_hardware": "4 M2x8 screws and 4 M2 nuts",
+  "thin_wall_checks": [
+    {
+      "x": -43,
+      "side": -1,
+      "thickness_mm": 1.6,
+      "material_fraction": 1.0
+    },
+    {
+      "x": -43,
+      "side": 1,
+      "thickness_mm": 1.6,
+      "material_fraction": 1.0
+    },
+    {
+      "x": 55,
+      "side": -1,
+      "thickness_mm": 1.6,
+      "material_fraction": 1.0
+    },
+    {
+      "x": 55,
+      "side": 1,
+      "thickness_mm": 1.6,
+      "material_fraction": 1.0
+    }
+  ],
+  "retention_tests": [
+    {
+      "lift_mm": 0.05,
+      "overlap_with_holding_rails_mm3": 7.199999999999591
+    },
+    {
+      "lift_mm": 0.1,
+      "overlap_with_holding_rails_mm3": 14.400000000000208
+    },
+    {
+      "lift_mm": 0.5,
+      "overlap_with_holding_rails_mm3": 283.200000000003
+    },
+    {
+      "lift_mm": 1,
+      "overlap_with_holding_rails_mm3": 883.2000000000031
+    },
+    {
+      "lift_mm": 5,
+      "overlap_with_holding_rails_mm3": 2923.2000000000066
+    }
+  ],
+  "intersections": [
+    {
+      "a": "chassis",
+      "b": "upper",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "lid",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "rail_negative",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "rail_positive",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "lid",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "rail_negative",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "rail_positive",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "rail_negative",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "rail_positive",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "rail_positive",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_leg1_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_leg1_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_leg2_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_leg2_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_leg3_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_leg3_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_leg4_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_leg4_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_tail_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_tail_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_leg1_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_leg1_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_leg2_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_leg2_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_leg3_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_leg3_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_leg4_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_leg4_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_tail_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_tail_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M3x14_-43_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M3x14_-43_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M3x14_55_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M3x14_55_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M3_nut_-43_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M3_nut_-43_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M3_nut_55_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M3_nut_55_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_SG90_1_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_SG90_2_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_SG90_3_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_SG90_4_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_SG90_tail_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_board_-55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_board_-55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_board_-55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_board_-55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_board_55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_board_55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2x8_board_55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ref_M2_nut_board_55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "breadboard",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "chassis",
+      "b": "ESP32",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_leg1_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_leg1_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_leg2_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_leg2_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_leg3_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_leg3_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_leg4_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_leg4_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_tail_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_tail_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_leg1_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_leg1_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_leg2_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_leg2_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_leg3_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_leg3_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_leg4_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_leg4_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_tail_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_tail_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M3x14_-43_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M3x14_-43_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M3x14_55_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M3x14_55_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M3_nut_-43_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M3_nut_-43_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M3_nut_55_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M3_nut_55_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_SG90_1_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_SG90_2_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_SG90_3_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_SG90_4_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_SG90_tail_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_board_-55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_board_-55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_board_-55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_board_-55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_board_55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_board_55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2x8_board_55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ref_M2_nut_board_55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "breadboard",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "upper",
+      "b": "ESP32",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_leg1_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_leg1_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_leg2_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_leg2_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_leg3_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_leg3_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_leg4_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_leg4_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_tail_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_tail_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_leg1_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_leg1_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_leg2_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_leg2_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_leg3_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_leg3_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_leg4_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_leg4_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_tail_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_tail_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M3x14_-43_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M3x14_-43_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M3x14_55_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M3x14_55_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M3_nut_-43_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M3_nut_-43_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M3_nut_55_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M3_nut_55_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_SG90_1_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_SG90_2_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_SG90_3_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_SG90_4_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_SG90_tail_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_board_-55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_board_-55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_board_-55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_board_-55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_board_55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_board_55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2x8_board_55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ref_M2_nut_board_55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "breadboard",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "lid",
+      "b": "ESP32",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_leg1_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_leg1_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_leg2_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_leg2_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_leg3_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_leg3_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_leg4_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_leg4_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_tail_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_tail_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_leg1_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_leg1_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_leg2_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_leg2_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_leg3_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_leg3_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_leg4_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_leg4_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_tail_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_tail_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M3x14_-43_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M3x14_-43_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M3x14_55_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M3x14_55_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M3_nut_-43_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M3_nut_-43_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M3_nut_55_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M3_nut_55_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_SG90_1_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_SG90_2_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_SG90_3_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_SG90_4_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_SG90_tail_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_board_-55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_board_-55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_board_-55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_board_-55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_board_55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_board_55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2x8_board_55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ref_M2_nut_board_55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "breadboard",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_negative",
+      "b": "ESP32",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_leg1_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_leg1_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_leg2_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_leg2_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_leg3_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_leg3_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_leg4_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_leg4_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_tail_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_tail_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_leg1_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_leg1_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_leg2_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_leg2_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_leg3_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_leg3_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_leg4_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_leg4_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_tail_-14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_tail_14.3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M3x14_-43_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M3x14_-43_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M3x14_55_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M3x14_55_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M3_nut_-43_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M3_nut_-43_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M3_nut_55_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M3_nut_55_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_SG90_1_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_SG90_2_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_SG90_3_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_SG90_4_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_SG90_tail_flange",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_board_-55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_board_-55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_board_-55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_board_-55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_board_55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_board_55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2x8_board_55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ref_M2_nut_board_55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "breadboard",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "rail_positive",
+      "b": "ESP32",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "changed_volume_mm3": 11222.04911927304
+}

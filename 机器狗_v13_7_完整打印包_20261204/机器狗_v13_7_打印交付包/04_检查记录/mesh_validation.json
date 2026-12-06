@@ -1,0 +1,616 @@
+{
+  "topology": [
+    {
+      "name": "ref_ESP32",
+      "bad_edges": [],
+      "volume_mm3": 8889.999999999993
+    },
+    {
+      "name": "ref_M2_nut_board_-55.5_-34",
+      "bad_edges": [],
+      "volume_mm3": 17.146696570251684
+    },
+    {
+      "name": "ref_M2_nut_board_-55.5_34",
+      "bad_edges": [],
+      "volume_mm3": 17.146696570251507
+    },
+    {
+      "name": "ref_M2_nut_board_55.5_-34",
+      "bad_edges": [],
+      "volume_mm3": 17.146696570251283
+    },
+    {
+      "name": "ref_M2_nut_board_55.5_34",
+      "bad_edges": [],
+      "volume_mm3": 17.146696570251926
+    },
+    {
+      "name": "ref_M2_nut_leg1_-14.3",
+      "bad_edges": [],
+      "volume_mm3": 17.14668681599213
+    },
+    {
+      "name": "ref_M2_nut_leg1_14.3",
+      "bad_edges": [],
+      "volume_mm3": 17.146687501820175
+    },
+    {
+      "name": "ref_M2_nut_leg2_-14.3",
+      "bad_edges": [],
+      "volume_mm3": 17.14668750182047
+    },
+    {
+      "name": "ref_M2_nut_leg2_14.3",
+      "bad_edges": [],
+      "volume_mm3": 17.146686815992293
+    },
+    {
+      "name": "ref_M2_nut_leg3_-14.3",
+      "bad_edges": [],
+      "volume_mm3": 17.146686815992318
+    },
+    {
+      "name": "ref_M2_nut_leg3_14.3",
+      "bad_edges": [],
+      "volume_mm3": 17.146687501820356
+    },
+    {
+      "name": "ref_M2_nut_leg4_-14.3",
+      "bad_edges": [],
+      "volume_mm3": 17.146687501820224
+    },
+    {
+      "name": "ref_M2_nut_leg4_14.3",
+      "bad_edges": [],
+      "volume_mm3": 17.146686815992044
+    },
+    {
+      "name": "ref_M2_nut_tail_-14.3",
+      "bad_edges": [],
+      "volume_mm3": 17.14668683471019
+    },
+    {
+      "name": "ref_M2_nut_tail_14.3",
+      "bad_edges": [],
+      "volume_mm3": 17.146686834710415
+    },
+    {
+      "name": "ref_M2x8_board_-55.5_-34",
+      "bad_edges": [],
+      "volume_mm3": 45.21192502551571
+    },
+    {
+      "name": "ref_M2x8_board_-55.5_34",
+      "bad_edges": [],
+      "volume_mm3": 45.21192502551614
+    },
+    {
+      "name": "ref_M2x8_board_55.5_-34",
+      "bad_edges": [],
+      "volume_mm3": 45.21192502551614
+    },
+    {
+      "name": "ref_M2x8_board_55.5_34",
+      "bad_edges": [],
+      "volume_mm3": 45.21192502551564
+    },
+    {
+      "name": "ref_M2x8_leg1_-14.3",
+      "bad_edges": [],
+      "volume_mm3": 45.21196441520415
+    },
+    {
+      "name": "ref_M2x8_leg1_14.3",
+      "bad_edges": [],
+      "volume_mm3": 45.211963337897394
+    },
+    {
+      "name": "ref_M2x8_leg2_-14.3",
+      "bad_edges": [],
+      "volume_mm3": 45.21196333789733
+    },
+    {
+      "name": "ref_M2x8_leg2_14.3",
+      "bad_edges": [],
+      "volume_mm3": 45.211964415204015
+    },
+    {
+      "name": "ref_M2x8_leg3_-14.3",
+      "bad_edges": [],
+      "volume_mm3": 45.211964415204065
+    },
+    {
+      "name": "ref_M2x8_leg3_14.3",
+      "bad_edges": [],
+      "volume_mm3": 45.21196333789755
+    },
+    {
+      "name": "ref_M2x8_leg4_-14.3",
+      "bad_edges": [],
+      "volume_mm3": 45.21196333789734
+    },
+    {
+      "name": "ref_M2x8_leg4_14.3",
+      "bad_edges": [],
+      "volume_mm3": 45.21196441520411
+    },
+    {
+      "name": "ref_M2x8_tail_-14.3",
+      "bad_edges": [],
+      "volume_mm3": 45.2119655260847
+    },
+    {
+      "name": "ref_M2x8_tail_14.3",
+      "bad_edges": [],
+      "volume_mm3": 45.211965526084775
+    },
+    {
+      "name": "ref_M3_nut_-43_-1",
+      "bad_edges": [],
+      "volume_mm3": 45.91897148770078
+    },
+    {
+      "name": "ref_M3_nut_-43_1",
+      "bad_edges": [],
+      "volume_mm3": 45.91897148769968
+    },
+    {
+      "name": "ref_M3_nut_55_-1",
+      "bad_edges": [],
+      "volume_mm3": 45.918971487700524
+    },
+    {
+      "name": "ref_M3_nut_55_1",
+      "bad_edges": [],
+      "volume_mm3": 45.918971487699984
+    },
+    {
+      "name": "ref_M3x14_-43_-1",
+      "bad_edges": [],
+      "volume_mm3": 140.98005164076923
+    },
+    {
+      "name": "ref_M3x14_-43_1",
+      "bad_edges": [],
+      "volume_mm3": 140.98005164076912
+    },
+    {
+      "name": "ref_M3x14_55_-1",
+      "bad_edges": [],
+      "volume_mm3": 140.9800516407707
+    },
+    {
+      "name": "ref_M3x14_55_1",
+      "bad_edges": [],
+      "volume_mm3": 140.9800516407713
+    },
+    {
+      "name": "ref_SG90_1_flange",
+      "bad_edges": [],
+      "volume_mm3": 6770.949387669778
+    },
+    {
+      "name": "ref_SG90_2_flange",
+      "bad_edges": [],
+      "volume_mm3": 6770.9493876697725
+    },
+    {
+      "name": "ref_SG90_3_flange",
+      "bad_edges": [],
+      "volume_mm3": 6770.949387669778
+    },
+    {
+      "name": "ref_SG90_4_flange",
+      "bad_edges": [],
+      "volume_mm3": 6770.949387669772
+    },
+    {
+      "name": "ref_SG90_tail_flange",
+      "bad_edges": [],
+      "volume_mm3": 6770.948376153156
+    },
+    {
+      "name": "ref_屏幕模块",
+      "bad_edges": [],
+      "volume_mm3": 13801.199432373047
+    },
+    {
+      "name": "ref_腿1",
+      "bad_edges": [],
+      "volume_mm3": 3236.877526460495
+    },
+    {
+      "name": "ref_腿2",
+      "bad_edges": [],
+      "volume_mm3": 3236.877665963967
+    },
+    {
+      "name": "ref_腿3",
+      "bad_edges": [],
+      "volume_mm3": 3236.877526460495
+    },
+    {
+      "name": "ref_腿4",
+      "bad_edges": [],
+      "volume_mm3": 3236.877665963967
+    },
+    {
+      "name": "ref_面包板",
+      "bad_edges": [],
+      "volume_mm3": 82000.0
+    },
+    {
+      "name": "上壳_v13_6_维修开窗",
+      "bad_edges": [],
+      "volume_mm3": 59085.91468392757
+    },
+    {
+      "name": "尾巴_闪电",
+      "bad_edges": [],
+      "volume_mm3": 2703.097910362294
+    },
+    {
+      "name": "底盖_最终",
+      "bad_edges": [],
+      "volume_mm3": 11902.400123596186
+    },
+    {
+      "name": "底盘_v13_7_厚挡壁与压条座",
+      "bad_edges": [],
+      "volume_mm3": 56812.55447669579
+    },
+    {
+      "name": "面包板压条_-1",
+      "bad_edges": [],
+      "volume_mm3": 1742.299311858098
+    },
+    {
+      "name": "面包板压条_1",
+      "bad_edges": [],
+      "volume_mm3": 1742.299311858098
+    },
+    {
+      "name": "顶盖_v13_6_承压垫与轻量筋",
+      "bad_edges": [],
+      "volume_mm3": 39647.86899971442
+    }
+  ],
+  "new_part_intersections": [
+    {
+      "a": "ref_ESP32",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_board_-55.5_-34",
+      "b": "ref_M2x8_board_-55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_board_-55.5_-34",
+      "b": "上壳_v13_6_维修开窗",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_board_-55.5_-34",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_board_-55.5_34",
+      "b": "ref_M2x8_board_-55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_board_-55.5_34",
+      "b": "上壳_v13_6_维修开窗",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_board_-55.5_34",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_board_55.5_-34",
+      "b": "ref_M2x8_board_55.5_-34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_board_55.5_-34",
+      "b": "上壳_v13_6_维修开窗",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_board_55.5_-34",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_board_55.5_34",
+      "b": "ref_M2x8_board_55.5_34",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_board_55.5_34",
+      "b": "上壳_v13_6_维修开窗",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_board_55.5_34",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_leg1_-14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_leg1_14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_leg2_-14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_leg2_14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_leg3_-14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_leg3_14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_leg4_-14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_leg4_14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_tail_-14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2_nut_tail_14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_board_-55.5_-34",
+      "b": "上壳_v13_6_维修开窗",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_board_-55.5_-34",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_board_-55.5_-34",
+      "b": "面包板压条_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_board_-55.5_34",
+      "b": "上壳_v13_6_维修开窗",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_board_-55.5_34",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_board_-55.5_34",
+      "b": "面包板压条_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_board_55.5_-34",
+      "b": "上壳_v13_6_维修开窗",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_board_55.5_-34",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_board_55.5_-34",
+      "b": "面包板压条_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_board_55.5_34",
+      "b": "上壳_v13_6_维修开窗",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_board_55.5_34",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_board_55.5_34",
+      "b": "面包板压条_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_leg1_-14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_leg1_14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_leg2_-14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_leg2_14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_leg3_-14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_leg3_14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_leg4_-14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_leg4_14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_tail_-14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M2x8_tail_14.3",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M3_nut_-43_-1",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M3_nut_-43_1",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M3_nut_55_-1",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M3_nut_55_1",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M3x14_-43_-1",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M3x14_-43_1",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M3x14_55_-1",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_M3x14_55_1",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_SG90_1_flange",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_SG90_2_flange",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_SG90_3_flange",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_SG90_4_flange",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_SG90_tail_flange",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_屏幕模块",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ref_面包板",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "上壳_v13_6_维修开窗",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "上壳_v13_6_维修开窗",
+      "b": "面包板压条_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "上壳_v13_6_维修开窗",
+      "b": "面包板压条_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "底盖_最终",
+      "b": "底盘_v13_7_厚挡壁与压条座",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "底盘_v13_7_厚挡壁与压条座",
+      "b": "面包板压条_-1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "底盘_v13_7_厚挡壁与压条座",
+      "b": "面包板压条_1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "底盘_v13_7_厚挡壁与压条座",
+      "b": "顶盖_v13_6_承压垫与轻量筋",
+      "overlap_mm3": 0.0
+    }
+  ]
+}

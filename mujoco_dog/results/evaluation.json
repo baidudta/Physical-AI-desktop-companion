@@ -1,0 +1,165 @@
+{
+  "duration_s": 20,
+  "mujoco": "3.3.7",
+  "policy_sha256": "c0dc341caf10c209b249cbddc5c448be9f624d294d718f889a59358e38e38469",
+  "model_sha256": "e0dda3129cc224607049deca3f52b7ee052c9f5bb4ee3150b4cdfa6ef551a799",
+  "runs": {
+    "neutral": {
+      "score": -0.037500108953466005,
+      "forward_m": 8.90496835280084e-07,
+      "speed_m_s": 4.45248417640042e-08,
+      "lateral_m": 4.036260721967558e-16,
+      "peak_lateral_m": 4.036260721967558e-16,
+      "peak_tilt_deg": 0.06609149074118084,
+      "peak_yaw_deg": 1.6441831901143995e-14,
+      "belly_contact_fraction": 0.0,
+      "airborne_fraction": 0.0,
+      "swing_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fallen": false,
+      "friction": 0.8,
+      "chassis_mass_scale": 1,
+      "angle_range_deg": [
+        -0.49307031425501346,
+        -0.23792816651590543
+      ],
+      "end_yaw_deg": -1.6437690314242836e-14,
+      "pass": true
+    },
+    "nominal": {
+      "score": 0.0940709061089672,
+      "forward_m": 2.434160929769822,
+      "speed_m_s": 0.1217080464884911,
+      "lateral_m": 0.0713760616484991,
+      "peak_lateral_m": 0.0713760616484991,
+      "peak_tilt_deg": 5.636842817203798,
+      "peak_yaw_deg": 6.514258905939953,
+      "belly_contact_fraction": 0.0,
+      "airborne_fraction": 0.0164,
+      "swing_fraction": [
+        0.5972307692307692,
+        0.6041025641025641,
+        0.4807179487179487,
+        0.4718974358974359
+      ],
+      "fallen": false,
+      "friction": 0.8,
+      "chassis_mass_scale": 1,
+      "angle_range_deg": [
+        -22.28453519789487,
+        55.10710199537001
+      ],
+      "end_yaw_deg": 3.2114288730662466,
+      "pass": true
+    },
+    "holdout_1": {
+      "score": 0.08239089660274716,
+      "forward_m": 2.37500305454162,
+      "speed_m_s": 0.118750152727081,
+      "lateral_m": -0.03585805874071425,
+      "peak_lateral_m": 0.04171871536215939,
+      "peak_tilt_deg": 5.744562550055329,
+      "peak_yaw_deg": 5.927105708941075,
+      "belly_contact_fraction": 0.0,
+      "airborne_fraction": 0.03,
+      "swing_fraction": [
+        0.6111794871794872,
+        0.6093333333333333,
+        0.48420512820512823,
+        0.48328205128205126
+      ],
+      "fallen": false,
+      "friction": 0.72,
+      "chassis_mass_scale": 1.03,
+      "angle_range_deg": [
+        -22.285743286037434,
+        54.98603090323325
+      ],
+      "end_yaw_deg": -0.15150468464729247,
+      "pass": true
+    },
+    "holdout_2": {
+      "score": 0.10322660174136142,
+      "forward_m": 2.4689716478278623,
+      "speed_m_s": 0.12344858239139311,
+      "lateral_m": -0.006285048181505483,
+      "peak_lateral_m": 0.041480004530231616,
+      "peak_tilt_deg": 5.5820042167975545,
+      "peak_yaw_deg": 6.0867801467898985,
+      "belly_contact_fraction": 0.0,
+      "airborne_fraction": 0.0108,
+      "swing_fraction": [
+        0.5773333333333334,
+        0.5788717948717949,
+        0.46594871794871795,
+        0.46225641025641023
+      ],
+      "fallen": false,
+      "friction": 0.9,
+      "chassis_mass_scale": 1.05,
+      "angle_range_deg": [
+        -22.285718928936085,
+        55.09753943932477
+      ],
+      "end_yaw_deg": 4.820971480786125,
+      "pass": true
+    },
+    "holdout_3": {
+      "score": 0.07047896137149776,
+      "forward_m": 2.3706467564772695,
+      "speed_m_s": 0.11853233782386348,
+      "lateral_m": 0.12039581724490656,
+      "peak_lateral_m": 0.12039581724490656,
+      "peak_tilt_deg": 5.5260059059767155,
+      "peak_yaw_deg": 7.619011522515656,
+      "belly_contact_fraction": 0.0,
+      "airborne_fraction": 0.0347,
+      "swing_fraction": [
+        0.6164102564102564,
+        0.628,
+        0.49723076923076925,
+        0.49446153846153845
+      ],
+      "fallen": false,
+      "friction": 0.61,
+      "chassis_mass_scale": 1.1,
+      "angle_range_deg": [
+        -22.280306693712813,
+        54.956904067606395
+      ],
+      "end_yaw_deg": 2.643138676929287,
+      "pass": true
+    },
+    "holdout_4": {
+      "score": 0.10082574224787812,
+      "forward_m": 2.454158668417221,
+      "speed_m_s": 0.12270793342086106,
+      "lateral_m": 0.061123478960278574,
+      "peak_lateral_m": 0.061123478960278574,
+      "peak_tilt_deg": 5.31544110013108,
+      "peak_yaw_deg": 6.635388900847753,
+      "belly_contact_fraction": 0.0,
+      "airborne_fraction": 0.0103,
+      "swing_fraction": [
+        0.585025641025641,
+        0.5875897435897436,
+        0.47312820512820514,
+        0.46707692307692306
+      ],
+      "fallen": false,
+      "friction": 0.98,
+      "chassis_mass_scale": 0.9,
+      "angle_range_deg": [
+        -22.285928381514523,
+        55.14395725876464
+      ],
+      "end_yaw_deg": 6.302631654461535,
+      "pass": true
+    }
+  },
+  "all_passed": true
+}

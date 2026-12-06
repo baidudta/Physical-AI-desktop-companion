@@ -1,0 +1,142 @@
+[
+  {
+    "file": "01_chassis_x1.stl",
+    "triangles": 14756,
+    "dimensions_mm": [
+      136.60000610351562,
+      106.80000305175781,
+      87.0
+    ],
+    "min_z": 0.0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "volume_mm3": 56812.55447669579,
+    "sha256": "5f1a8d37730139127a7bb5bc902bfa4f6abf6ecec06b36457368ad9504b58b91"
+  },
+  {
+    "file": "02_upper_shell_x1.stl",
+    "triangles": 3740,
+    "dimensions_mm": [
+      141.60000610351562,
+      110.0,
+      97.39710998535156
+    ],
+    "min_z": 0.0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "volume_mm3": 59085.9613887377,
+    "sha256": "110e35bb4d81ae6b013b3fa68ff9388ed5d219f52933a274939fb4ba6465dbeb"
+  },
+  {
+    "file": "03_top_lid_x1.stl",
+    "triangles": 2052,
+    "dimensions_mm": [
+      147.10000610351562,
+      115.5,
+      16.350013732910156
+    ],
+    "min_z": 0.0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "volume_mm3": 39647.88478026491,
+    "sha256": "d6f0d1ed4cf0e31d299c2420e12aaa31ea75c561132ac796219e8ab4f226ec7b"
+  },
+  {
+    "file": "04_bottom_cover_x1.stl",
+    "triangles": 84,
+    "dimensions_mm": [
+      88.0,
+      68.0,
+      12.600000381469727
+    ],
+    "min_z": 0.0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "volume_mm3": 11902.40024089814,
+    "sha256": "48bebc7638d9ff2915d07c1d5c08f607ebad8fc24aaa8178aeca42d9dad8b4dc"
+  },
+  {
+    "file": "05_leg_1_x1.stl",
+    "triangles": 280,
+    "dimensions_mm": [
+      27.26999855041504,
+      46.45000076293945,
+      7.400001525878906
+    ],
+    "min_z": 0.0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "volume_mm3": 3236.8775135474357,
+    "sha256": "bf9c8d33732c7c28f91a95c82b8606c08793b7c5b45dc7e5c1d2856792b45e30"
+  },
+  {
+    "file": "06_leg_2_x1.stl",
+    "triangles": 280,
+    "dimensions_mm": [
+      27.270000457763672,
+      46.45000076293945,
+      7.400001525878906
+    ],
+    "min_z": 0.0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "volume_mm3": 3236.8776530509217,
+    "sha256": "545d2418d06a12a9385b111e8ea5b394262ec5f817379da3fa7005d81846b8b1"
+  },
+  {
+    "file": "07_leg_3_x1.stl",
+    "triangles": 280,
+    "dimensions_mm": [
+      27.26999855041504,
+      46.45000076293945,
+      7.400001525878906
+    ],
+    "min_z": 0.0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "volume_mm3": 3236.8775135474357,
+    "sha256": "38eae5174fde18c79e45fc185faba570977ba9d4c0c5d65808c99a014a8c9628"
+  },
+  {
+    "file": "08_leg_4_x1.stl",
+    "triangles": 280,
+    "dimensions_mm": [
+      27.270000457763672,
+      46.45000076293945,
+      7.400001525878906
+    ],
+    "min_z": 0.0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "volume_mm3": 3236.8776530509217,
+    "sha256": "8014efd27bf6068d3dbff57788719951d47e644df2ef3e233f62ced73b0703d0"
+  },
+  {
+    "file": "09_tail_x1.stl",
+    "triangles": 484,
+    "dimensions_mm": [
+      60.44999694824219,
+      32.5,
+      6.0
+    ],
+    "min_z": 0.0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "volume_mm3": 2703.0977961881495,
+    "sha256": "7f3f1c7ffac25b36f5d4f0c7124352ba8183222cc5cfd80c92222e8ff484d155"
+  },
+  {
+    "file": "10_board_rail_x2.stl",
+    "triangles": 892,
+    "dimensions_mm": [
+      121.0,
+      6.0,
+      2.700000762939453
+    ],
+    "min_z": 0.0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding": 0,
+    "volume_mm3": 1742.2993116016523,
+    "sha256": "fea981e7d90b5b357f8935974969d7570a8c375be95b8ad44f7483e0bb712450"
+  }
+]

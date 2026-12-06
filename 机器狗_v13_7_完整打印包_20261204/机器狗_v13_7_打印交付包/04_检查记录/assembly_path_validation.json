@@ -1,0 +1,85 @@
+{
+  "samples": [
+    {
+      "part": "upper",
+      "lift_mm": 0.25,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "upper",
+      "lift_mm": 1,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "upper",
+      "lift_mm": 3,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "upper",
+      "lift_mm": 5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "upper",
+      "lift_mm": 10,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "upper",
+      "lift_mm": 20,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "upper",
+      "lift_mm": 40,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "upper",
+      "lift_mm": 90,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "lid",
+      "lift_mm": 0.25,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "lid",
+      "lift_mm": 1,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "lid",
+      "lift_mm": 3,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "lid",
+      "lift_mm": 5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "lid",
+      "lift_mm": 10,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "lid",
+      "lift_mm": 20,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "lid",
+      "lift_mm": 40,
+      "overlap_mm3": 0.0
+    },
+    {
+      "part": "lid",
+      "lift_mm": 90,
+      "overlap_mm3": 0.0
+    }
+  ],
+  "nut_insertion_samples_passed": 20
+}

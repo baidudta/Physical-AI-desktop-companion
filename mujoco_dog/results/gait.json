@@ -1,0 +1,32 @@
+{
+  "algorithm": "CEM (elite policy search)",
+  "seed": 37,
+  "generations_completed": 45,
+  "population": 96,
+  "parameter_names": [
+    "Hz",
+    "front_bias",
+    "rear_bias",
+    "front_amp",
+    "rear_amp",
+    "rear_phase",
+    "left_right_phase",
+    "front_skew",
+    "rear_skew",
+    "harmonic_phase"
+  ],
+  "parameters": [
+    2.040007657044491,
+    0.1754253327718857,
+    0.6,
+    0.5389601519380522,
+    0.3213694846203212,
+    2.7194222846413396,
+    3.115689931108774,
+    -0.32281963840351807,
+    -0.22849465875570157,
+    0.08161642603766761
+  ],
+  "selection_score": 0.09415164990677721,
+  "mujoco": "3.3.7"
+}
