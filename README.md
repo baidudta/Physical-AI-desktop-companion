@@ -36,7 +36,7 @@
 | | |
 | :---: | :---: |
 | <img src="images/01-assembled-companion.jpg" alt="组装完成的桌宠" width="100%"> | <img src="images/02-companion-with-dog-figure.jpg" alt="搭配小狗摆件" width="100%"> |
-| **组装完成**：3D 打印六边形机身，正面 ESP 小屏实时显示 Codex 任务进度 | **角色化形象**：机身顶部可摆放小狗等摆件，屏幕同步显示任务计划 |
+| **组装完成**：3D 打印六边形机身，正面 ESP 小屏实时显示 Codex 任务进度 | **角色化形象**：机身顶部可摆放奶娃等摆件，屏幕同步显示任务计划 |
 | <img src="images/03-assembly-team.jpg" alt="团队组装" width="100%"> | <img src="images/04-servo-frame.jpg" alt="舵机骨架" width="100%"> |
 | **团队协作**：现场组装机器狗结构与电路 | **舵机骨架**：3D 打印框架、四足舵机与走线 |
 
